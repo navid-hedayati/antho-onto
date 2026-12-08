@@ -1,6 +1,8 @@
 # Antho-Onto
 An anthology of ontologies
 
+![Antho-Onto Logo](assets/Antho-Onto Knowledge Analytics Logo.png)
+
 **An open catalogue and analytical framework for ontologies.**
 
 *Explore. Measure. Understand.*
